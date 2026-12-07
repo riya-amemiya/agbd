@@ -56,8 +56,8 @@
 		"@types/react": "19.3.3",
 		"chalk": "6.0.1",
 		"ink-testing-library": "4.0.0",
-		"oxfmt": "0.80.0",
-		"oxlint": "1.95.0",
+		"oxfmt": "0.81.0",
+		"oxlint": "1.96.0",
 		"ts-node": "10.9.2",
 		"typescript": "7.0.2"
 	}
